@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Management System — Kiana Javdani Masror</title>
+<meta name="description" content="Case study: Designing an HR SaaS platform for attendance tracking, leave management, and overtime monitoring.">
+<link rel="stylesheet" href="../styles/portfolio.css">
+<link rel="stylesheet" href="../styles/casestudy.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="nav-logo">KJ<b>.</b></a>
+    <nav class="nav-links"><a href="../index.html#work">Work</a><a href="../index.html#process">Process</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav>
+    <div class="nav-right">
+      <button class="theme-btn" aria-label="Toggle theme"><span class="theme-icon">☀</span></button>
+      <a href="../index.html#contact" class="btn btn-primary btn-sm">Book a Call</a>
+      <button class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div>
+
+<section class="cs-hero">
+  <div class="wrap">
+    <a href="../index.html#work" class="cs-back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>All Work</a>
+    <div class="cs-cat">HR SaaS / Internal Tool</div>
+    <h1 class="h1 cs-title">Employee Management System</h1>
+    <p class="cs-lead">Designing a cross-platform HR system for attendance tracking, leave management, and overtime monitoring — fully localized for Persian-speaking teams with complete RTL support.</p>
+    <div class="cs-meta">
+      <div><div class="cm-lbl">Role</div><div class="cm-val">Product Designer</div></div>
+      <div><div class="cm-lbl">Company</div><div class="cm-val">Damsun Rayaneh</div></div>
+      <div><div class="cm-lbl">Timeline</div><div class="cm-val">Apr 2025 — Present</div></div>
+      <div><div class="cm-lbl">Platform</div><div class="cm-val">Web + Mobile (RTL)</div></div>
+      <div><div class="cm-lbl">Industry</div><div class="cm-val">HR / Workforce</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Hero visual: phone frame -->
+<div style="background:var(--surface);padding:72px 0;display:flex;align-items:center;justify-content:center" data-aos="scale">
+  <div class="phone">
+    <div class="phone-notch"></div>
+    <div class="phone-inner">
+      <img src="../uploads/Html%20%E2%86%92%20Body.png" alt="Mobile Employee Dashboard — Persian RTL">
+    </div>
+  </div>
+</div>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <div class="cs-2col">
+      <div data-aos="right">
+        <div class="cs-slbl">Context</div>
+        <h2 class="cs-stitle">Managing workforce complexity</h2>
+        <p class="cs-body">The employee management system serves HR managers and individual employees at Damsun Rayaneh. HR admins need a web dashboard to approve leaves, track overtime, and generate reports. Employees need a mobile interface to check in, submit requests, and track their own activity.</p>
+        <p class="cs-body" style="margin-top:14px">The product required full Persian RTL localization throughout — not just text direction, but adapted layout patterns, icon placement, and interaction conventions for Persian-speaking users.</p>
+      </div>
+      <div data-aos="left">
+        <div class="cs-callout">
+          <p><strong>Two user groups:</strong> HR admins on web (complex reporting, approval workflows) and employees on mobile (personal attendance, quick actions, ticket management).</p>
+        </div>
+        <div class="cs-callout" style="margin-top:0">
+          <p><strong>Design goal:</strong> Make daily attendance and leave workflows fast enough that employees complete them in under 30 seconds — without errors or needing help desk support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">UX Challenges</div>
+    <h2 class="cs-stitle" data-aos="up">Design problems to solve</h2>
+    <div class="chal-grid">
+      <div class="chal-card" data-aos="up" data-d="1"><div class="chal-n">01</div><div class="chal-title">RTL complexity</div><div class="chal-desc">Persian RTL layouts require more than flipping direction — icon meanings, chart reading patterns, and CTA placement all need adaptation for right-to-left reading flow.</div></div>
+      <div class="chal-card" data-aos="up" data-d="2"><div class="chal-n">02</div><div class="chal-title">Mobile-first for employees</div><div class="chal-desc">Employees needed a mobile app as their primary interface — heavy reporting UI designed for desktop doesn't translate well to small screens. Needed a mobile-specific information hierarchy.</div></div>
+      <div class="chal-card" data-aos="up" data-d="3"><div class="chal-n">03</div><div class="chal-title">Activity vs. reporting</div><div class="chal-desc">Employees want to see their personal activity quickly. Managers want aggregate reporting. Serving both users well without building two separate products was a core design challenge.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">Design Solution — Mobile App</div>
+    <h2 class="cs-stitle" data-aos="up">Fast, focused, and familiar</h2>
+    <p class="cs-body" data-aos="up">The mobile interface (shown above) is structured around three zones: personal identity (top), quick actions (middle grid), and recent activity (bottom list). This mirrors the mental model employees already have — "who am I, what can I do, what just happened."</p>
+    <div class="dec-grid" style="margin-top:32px">
+      <div class="dec-card" data-aos="up" data-d="1"><div class="dec-lbl">Weekly Activity Chart</div><div class="dec-title">Bar chart with active day highlighted</div><div class="dec-desc">A simple bar chart showing the last 10 days of attendance hours. The current day is highlighted in orange — giving employees immediate context for their week without needing to navigate.</div></div>
+      <div class="dec-card" data-aos="up" data-d="2"><div class="dec-lbl">Quick Actions Grid</div><div class="dec-title">8 icon-based actions in a 4×2 grid</div><div class="dec-desc">Color-coded action icons (مرخصی، اسکن، میزکار، گزارش‌عملکرد) use soft pastels on white backgrounds — clearly distinguishable, accessible, and culturally appropriate for the RTL context.</div></div>
+      <div class="dec-card" data-aos="up" data-d="3"><div class="dec-lbl">Recent Tickets</div><div class="dec-title">Status-coded ticket cards</div><div class="dec-desc">Ticket cards show status badge (باز / انتظار), duration, sender, department, and technology category — all critical metadata visible without opening the ticket.</div></div>
+      <div class="dec-card" data-aos="up" data-d="4"><div class="dec-lbl">Bottom Navigation</div><div class="dec-title">4-tab persistent navigation</div><div class="dec-desc">Clean bottom nav keeps the most-used sections (home, tags, tickets, profile) always accessible with a single tap — minimizing navigation overhead for daily users.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">Outcomes</div>
+    <h2 class="cs-stitle" data-aos="up">Impact</h2>
+    <div class="imp-grid">
+      <div class="imp-card" data-aos="up" data-d="1"><div class="imp-ic">⊕</div><div class="imp-title">Full RTL system delivered</div><div class="imp-desc">Complete RTL layout system covering typography, iconography, chart orientation, and interaction patterns — ready for Persian-speaking users from day one.</div></div>
+      <div class="imp-card" data-aos="up" data-d="2"><div class="imp-ic">↯</div><div class="imp-title">Faster daily check-ins</div><div class="imp-desc">The quick action grid and bottom navigation reduced the average steps needed for common tasks (attendance, leave request) from 4+ screens to 2.</div></div>
+      <div class="imp-card" data-aos="up" data-d="3"><div class="imp-ic">▤</div><div class="imp-title">Scalable for web admin</div><div class="imp-desc">The same design system and component library underpins the web admin dashboard — reducing design and dev effort for the manager-facing reporting screens.</div></div>
+    </div>
+    <div class="cs-callout" style="margin-top:32px" data-aos="up">
+      <p><strong>Lesson learned:</strong> Designing for RTL is not just about mirroring. Cultural conventions, reading patterns, and even metaphors (e.g. "forward" = right in LTR, but right = back in RTL) require genuine design thinking, not just CSS direction flipping.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="proj-nav">
+    <a href="crm-system.html" class="pn-card"><div class="pn-dir">← Previous</div><div class="pn-title">CRM System</div></a>
+    <a href="timesheet-platform.html" class="pn-card next"><div class="pn-dir">Next →</div><div class="pn-title">Timesheet Platform</div></a>
+  </div>
+</div>
+<footer><div class="wrap footer-inner"><div class="footer-brand">Kiana Javdani Masror</div><div class="footer-copy">© 2026 — Product Designer</div></div></footer>
+  <div class="tp-sec"><div class="tp-lbl">Theme</div><div class="tp-options"><button class="tp-opt" onclick="document.documentElement.setAttribute('data-theme','dark');localStorage.setItem('kj-theme','dark');this.parentNode.querySelectorAll('.tp-opt').forEach(o=>o.classList.remove('on'));this.classList.add('on')">Dark</button><button class="tp-opt" onclick="document.documentElement.setAttribute('data-theme','light');localStorage.setItem('kj-theme','light');this.parentNode.querySelectorAll('.tp-opt').forEach(o=>o.classList.remove('on'));this.classList.add('on')">Light</button></div></div>
+  <div class="tp-sec"><div class="tp-lbl">Accent</div><div class="tp-swatches" id="tp-swatches"></div></div>
+  <div class="tp-sec"><div class="tp-lbl">Font</div><div class="tp-options" id="tp-fonts"></div></div>
+</div>
+<script src="../js/portfolio.js"></script>
+</body>
+</html>

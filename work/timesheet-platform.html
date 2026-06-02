@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timesheet Platform — Kiana Javdani Masror</title>
+<meta name="description" content="Case study: Designing a timesheet and workforce management platform for HR reporting and decision-making.">
+<link rel="stylesheet" href="../styles/portfolio.css">
+<link rel="stylesheet" href="../styles/casestudy.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="nav-logo">KJ<b>.</b></a>
+    <nav class="nav-links"><a href="../index.html#work">Work</a><a href="../index.html#process">Process</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav>
+    <div class="nav-right">
+      <button class="theme-btn" aria-label="Toggle theme"><span class="theme-icon">☀</span></button>
+      <a href="../index.html#contact" class="btn btn-primary btn-sm">Book a Call</a>
+      <button class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div>
+
+<section class="cs-hero">
+  <div class="wrap">
+    <a href="../index.html#work" class="cs-back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>All Work</a>
+    <div class="cs-cat">Productivity / Workforce Management</div>
+    <h1 class="h1 cs-title">Timesheet & Workforce Platform</h1>
+    <p class="cs-lead">Designing a time tracking and workforce reporting system that makes HR decision-making faster — with clear attendance data, leave status, and overtime tracking across teams.</p>
+    <div class="cs-meta">
+      <div><div class="cm-lbl">Role</div><div class="cm-val">Product Designer</div></div>
+      <div><div class="cm-lbl">Company</div><div class="cm-val">Damsun Rayaneh</div></div>
+      <div><div class="cm-lbl">Timeline</div><div class="cm-val">Apr 2025 — Present</div></div>
+      <div><div class="cm-lbl">Platform</div><div class="cm-val">Web (RTL / Persian)</div></div>
+      <div><div class="cm-lbl">Industry</div><div class="cm-val">HR / Productivity</div></div>
+    </div>
+  </div>
+</section>
+
+<div style="background:var(--surface);padding:64px 0" data-aos="scale">
+  <div class="wrap">
+    <div class="browser">
+      <div class="b-bar"><div class="b-dots"><div class="bd bd-r"></div><div class="bd bd-y"></div><div class="bd bd-g"></div></div><div class="b-url" style="direction:rtl;text-align:right">damsun.ir/dashboard/timesheet</div></div>
+      <div class="b-body"><img src="../uploads/photo_2026-06-01_15-37-32.jpg" alt="Timesheet Platform — Record Management"></div>
+    </div>
+  </div>
+</div>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <div class="cs-2col">
+      <div data-aos="right">
+        <div class="cs-slbl">Context</div>
+        <h2 class="cs-stitle">Time data as a decision tool</h2>
+        <p class="cs-body">The timesheet platform sits at the intersection of attendance records, HR approvals, and management reporting. HR managers needed a way to track hours, approve leave requests, flag overtime, and generate reports — all in a single, fast-to-navigate interface.</p>
+        <p class="cs-body" style="margin-top:14px">The previous workflow involved spreadsheets, manual approvals over messaging apps, and periodic exports — creating delays, errors, and lost records. The goal was to replace this with a purpose-built product that HR could trust.</p>
+      </div>
+      <div data-aos="left">
+        <div class="cs-callout">
+          <p><strong>Primary user:</strong> HR managers who review 20–80 employee records per week. Speed and accuracy matter more than feature completeness — they need to scan, approve, and move on.</p>
+        </div>
+        <div class="cs-callout" style="margin-top:0">
+          <p><strong>Design goal:</strong> Replace a 4-step manual process (check spreadsheet → message employee → update record → export report) with a single dashboard action.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">UX Challenges</div>
+    <h2 class="cs-stitle" data-aos="up">What made this hard to design</h2>
+    <div class="chal-grid">
+      <div class="chal-card" data-aos="up" data-d="1"><div class="chal-n">01</div><div class="chal-title">High record density</div><div class="chal-desc">HR managers need to review tens of records daily. The interface must support fast scanning — not individual card examination. Density and readability had to be carefully balanced.</div></div>
+      <div class="chal-card" data-aos="up" data-d="2"><div class="chal-n">02</div><div class="chal-title">Multi-status workflows</div><div class="chal-desc">Each record passes through multiple status stages (open, pending, closed, rejected). The UI had to communicate current status, possible next actions, and history — without overloading each row.</div></div>
+      <div class="chal-card" data-aos="up" data-d="3"><div class="chal-n">03</div><div class="chal-title">Date-range filtering for Persian calendar</div><div class="chal-desc">Persian date formats (Shamsi/Solar Hijri calendar) require custom date picker components — standard LTR date pickers don't apply. Every date input needed custom RTL treatment.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">Design Decisions</div>
+    <h2 class="cs-stitle" data-aos="up">Designing for speed and confidence</h2>
+    <div class="dec-grid">
+      <div class="dec-card" data-aos="up" data-d="1"><div class="dec-lbl">Record Table</div><div class="dec-title">High-density table with inline actions</div><div class="dec-desc">A dense but readable data table where each row shows title, company, advisor, creation date, close date, and action column. Information architecture follows Persian reading order (right to left).</div></div>
+      <div class="dec-card" data-aos="up" data-d="2"><div class="dec-lbl">Action System</div><div class="dec-title">Contextual inline operations</div><div class="dec-desc">Row actions (view, close, delete, info) appear as icon buttons in the far-left action column — matching Persian RTL convention. Destructive actions use red; non-destructive use neutral gray.</div></div>
+      <div class="dec-card" data-aos="up" data-d="3"><div class="dec-lbl">Filter Bar</div><div class="dec-title">Persistent filter strip above the table</div><div class="dec-desc">Date range (از تاریخ / تا تاریخ) and status filters live in a persistent strip above the table — always visible, never buried in a modal. Primary action: تایید (confirm) in brand orange.</div></div>
+      <div class="dec-card" data-aos="up" data-d="4"><div class="dec-lbl">Bulk Actions</div><div class="dec-title">Top-level confirm + delete for batch operations</div><div class="dec-desc">The تایید and حذف (delete) buttons at the top left enable batch operations on selected records — dramatically speeding up approval workflows for busy HR managers.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">Outcomes</div>
+    <h2 class="cs-stitle" data-aos="up">Impact</h2>
+    <div class="imp-grid">
+      <div class="imp-card" data-aos="up" data-d="1"><div class="imp-ic">◎</div><div class="imp-title">Faster approval workflows</div><div class="imp-desc">Inline actions and bulk approval reduced the number of interactions required per record — HR managers can process significantly more records in the same time.</div></div>
+      <div class="imp-card" data-aos="up" data-d="2"><div class="imp-ic">▦</div><div class="imp-title">Clearer status visibility</div><div class="imp-desc">Consistent status indicators and action icons made it immediately clear what state each record was in and what action was available — reducing errors and questions to admins.</div></div>
+      <div class="imp-card" data-aos="up" data-d="3"><div class="imp-ic">⊞</div><div class="imp-title">RTL date system established</div><div class="imp-desc">Designed and documented a reusable Persian date picker pattern that the development team could apply across all date input fields in the product.</div></div>
+    </div>
+    <div class="cs-callout" style="margin-top:32px" data-aos="up">
+      <p><strong>Lesson learned:</strong> Density in data-heavy products is not the enemy of usability — the enemy is inconsistency. When every row follows the same visual grammar, users can scan hundreds of records without consciously processing each one.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="proj-nav">
+    <a href="employee-management.html" class="pn-card"><div class="pn-dir">← Previous</div><div class="pn-title">Employee Management</div></a>
+    <a href="mobile-dashboard.html" class="pn-card next"><div class="pn-dir">Next →</div><div class="pn-title">Mobile Dashboard</div></a>
+  </div>
+</div>
+<footer><div class="wrap footer-inner"><div class="footer-brand">Kiana Javdani Masror</div><div class="footer-copy">© 2026 — Product Designer</div></div></footer>
+  <div class="tp-sec"><div class="tp-lbl">Theme</div><div class="tp-options"><button class="tp-opt" onclick="document.documentElement.setAttribute('data-theme','dark');localStorage.setItem('kj-theme','dark');this.parentNode.querySelectorAll('.tp-opt').forEach(o=>o.classList.remove('on'));this.classList.add('on')">Dark</button><button class="tp-opt" onclick="document.documentElement.setAttribute('data-theme','light');localStorage.setItem('kj-theme','light');this.parentNode.querySelectorAll('.tp-opt').forEach(o=>o.classList.remove('on'));this.classList.add('on')">Light</button></div></div>
+  <div class="tp-sec"><div class="tp-lbl">Accent</div><div class="tp-swatches" id="tp-swatches"></div></div>
+  <div class="tp-sec"><div class="tp-lbl">Font</div><div class="tp-options" id="tp-fonts"></div></div>
+</div>
+<script src="../js/portfolio.js"></script>
+</body>
+</html>

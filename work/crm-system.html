@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRM System — Kiana Javdani Masror</title>
+<meta name="description" content="Case study: Designing a B2B CRM platform to streamline customer management and sales workflows.">
+<link rel="stylesheet" href="../styles/portfolio.css">
+<link rel="stylesheet" href="../styles/casestudy.css">
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="nav-logo">KJ<b>.</b></a>
+    <nav class="nav-links"><a href="../index.html#work">Work</a><a href="../index.html#process">Process</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav>
+    <div class="nav-right">
+      <button class="theme-btn" aria-label="Toggle theme"><span class="theme-icon">☀</span></button>
+      <a href="../index.html#contact" class="btn btn-primary btn-sm">Book a Call</a>
+      <button class="menu-btn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></div>
+
+<section class="cs-hero">
+  <div class="wrap">
+    <a href="../index.html#work" class="cs-back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>All Work</a>
+    <div class="cs-cat">B2B SaaS / Enterprise</div>
+    <h1 class="h1 cs-title">CRM System — Damsun Rayaneh</h1>
+    <p class="cs-lead">Redesigning a B2B CRM platform to simplify customer management, streamline sales workflows, and make complex data tables actionable for operations teams.</p>
+    <div class="cs-meta">
+      <div><div class="cm-lbl">Role</div><div class="cm-val">Product Designer</div></div>
+      <div><div class="cm-lbl">Company</div><div class="cm-val">Damsun Rayaneh</div></div>
+      <div><div class="cm-lbl">Timeline</div><div class="cm-val">Apr 2025 — Present</div></div>
+      <div><div class="cm-lbl">Platform</div><div class="cm-val">Web (RTL / Persian)</div></div>
+      <div><div class="cm-lbl">Industry</div><div class="cm-val">B2B / Operations</div></div>
+    </div>
+  </div>
+</section>
+
+<div style="background:var(--surface);padding:64px 0" data-aos="scale">
+  <div class="wrap">
+    <div class="browser">
+      <div class="b-bar"><div class="b-dots"><div class="bd bd-r"></div><div class="bd bd-y"></div><div class="bd bd-g"></div></div><div class="b-url" style="direction:rtl;text-align:right">damsun.ir/dashboard/workspace</div></div>
+      <div class="b-body"><img src="../uploads/photo_2026-06-01_15-37-32.jpg" alt="Damsun CRM — Workspace Management"></div>
+    </div>
+  </div>
+</div>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <div class="cs-2col">
+      <div data-aos="right">
+        <div class="cs-slbl">Context</div>
+        <h2 class="cs-stitle">A CRM built for complex operations</h2>
+        <p class="cs-body">Damsun Rayaneh is a B2B platform used by operations teams to manage customer records, track case statuses, and coordinate multi-department workflows in Persian-language enterprises.</p>
+        <p class="cs-body" style="margin-top:14px">The existing system was built by engineers without design input — functional but difficult to use. Operations teams spent excessive time navigating tables, applying filters, and understanding record statuses.</p>
+      </div>
+      <div data-aos="left">
+        <div class="cs-callout">
+          <p><strong>Design brief:</strong> Improve usability of the core workspace (میزکار) — the primary data management view used by operations staff daily. Reduce time-to-action and error rate in record management.</p>
+        </div>
+        <div class="cs-callout" style="margin-top:0">
+          <p><strong>Constraint:</strong> Full RTL layout required throughout. Design system must respect Persian typography conventions and right-to-left reading patterns.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">UX Challenges</div>
+    <h2 class="cs-stitle" data-aos="up">Where the existing system failed</h2>
+    <div class="chal-grid">
+      <div class="chal-card" data-aos="up" data-d="1"><div class="chal-n">01</div><div class="chal-title">Filter overload</div><div class="chal-desc">Multiple filter fields (status, date range, company) were presented without clear visual grouping, causing confusion about active filters and their effects.</div></div>
+      <div class="chal-card" data-aos="up" data-d="2"><div class="chal-n">02</div><div class="chal-title">Unclear record status</div><div class="chal-desc">Status indicators (بستن, مشاهده سرنخ, اطلاعات) were inconsistent in visual weight, making it hard to scan a table and understand the current state at a glance.</div></div>
+      <div class="chal-card" data-aos="up" data-d="3"><div class="chal-n">03</div><div class="chal-title">Dense action patterns</div><div class="chal-desc">Multiple action buttons per row (view, close, delete, info) created visual noise and increased risk of accidental destructive actions.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">Design Decisions</div>
+    <h2 class="cs-stitle" data-aos="up">Simplifying complexity without removing power</h2>
+    <div class="dec-grid">
+      <div class="dec-card" data-aos="up" data-d="1"><div class="dec-lbl">Filter Design</div><div class="dec-title">Grouped filters with clear confirm/reset actions</div><div class="dec-desc">Grouped all filter inputs into a clearly labeled فیلتر (filter) section with distinct تایید (confirm) and حذف (reset) CTAs. Orange accent on the primary action maintains brand consistency.</div></div>
+      <div class="dec-card" data-aos="up" data-d="2"><div class="dec-lbl">Table Design</div><div class="dec-title">Progressive disclosure for row actions</div><div class="dec-desc">Actions only fully appear on row hover. Destructive actions (delete) use red icons. Info action uses a neutral icon. This reduces visual noise while keeping actions accessible.</div></div>
+      <div class="dec-card" data-aos="up" data-d="3"><div class="dec-lbl">Pagination</div><div class="dec-title">Clear position indicators with page size control</div><div class="dec-desc">Added page size selector and a clean numbered pagination pattern — users always know where they are in the dataset.</div></div>
+      <div class="dec-card" data-aos="up" data-d="4"><div class="dec-lbl">Branding</div><div class="dec-title">Damsun brand color system</div><div class="dec-desc">Used the Damsun orange accent (#F5A623) for primary actions and the Damsun logo mark in the header — maintaining brand identity throughout the product experience.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="cs-slbl" data-aos="up">Outcomes</div>
+    <h2 class="cs-stitle" data-aos="up">Impact</h2>
+    <div class="imp-grid">
+      <div class="imp-card" data-aos="up" data-d="1"><div class="imp-ic">◧</div><div class="imp-title">Reduced navigation confusion</div><div class="imp-desc">Clearer visual grouping of filters and actions reduced the time users spent understanding the interface before taking action.</div></div>
+      <div class="imp-card" data-aos="up" data-d="2"><div class="imp-ic">▦</div><div class="imp-title">Fewer accidental actions</div><div class="imp-desc">Progressive disclosure of row actions significantly reduced the visual noise that caused mis-clicks on destructive operations.</div></div>
+      <div class="imp-card" data-aos="up" data-d="3"><div class="imp-ic">◈</div><div class="imp-title">Scalable table pattern</div><div class="imp-desc">The table and filter system became a reusable pattern applied across other data views in the platform — reducing design and dev effort for future screens.</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="proj-nav">
+    <a href="ai-agent-platform.html" class="pn-card"><div class="pn-dir">← Previous</div><div class="pn-title">AI Agent Platform</div></a>
+    <a href="employee-management.html" class="pn-card next"><div class="pn-dir">Next →</div><div class="pn-title">Employee Management</div></a>
+  </div>
+</div>
+<footer><div class="wrap footer-inner"><div class="footer-brand">Kiana Javdani Masror</div><div class="footer-copy">© 2026 — Product Designer</div></div></footer>
+  <div class="tp-sec"><div class="tp-lbl">Theme</div><div class="tp-options"><button class="tp-opt" onclick="document.documentElement.setAttribute('data-theme','dark');localStorage.setItem('kj-theme','dark');this.parentNode.querySelectorAll('.tp-opt').forEach(o=>o.classList.remove('on'));this.classList.add('on')">Dark</button><button class="tp-opt" onclick="document.documentElement.setAttribute('data-theme','light');localStorage.setItem('kj-theme','light');this.parentNode.querySelectorAll('.tp-opt').forEach(o=>o.classList.remove('on'));this.classList.add('on')">Light</button></div></div>
+  <div class="tp-sec"><div class="tp-lbl">Accent</div><div class="tp-swatches" id="tp-swatches"></div></div>
+  <div class="tp-sec"><div class="tp-lbl">Font</div><div class="tp-options" id="tp-fonts"></div></div>
+</div>
+<script src="../js/portfolio.js"></script>
+</body>
+</html>
